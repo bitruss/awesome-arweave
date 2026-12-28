@@ -89,6 +89,7 @@ _This list is for projects, tools, or pretty much any things related to Arweave 
 
 - [ArDrive](https://ardrive.io/) - ArDrive is the app that lets you pay once to securely save your files forever on the Arweave permaweb.
 - [Bundlr Network](https://bundlr.network/) - We make permanent data storage easy.
+- [Long Drive](https://longdrive.cc/) - Pay once and keep your family's photos, videos and documents forever on the Arweave permaweb.
 - [Meson Network](https://meson.network/) - Bandwidth trading platform built on blockchain.
 - [Media Foundation](https://media.network/) - Media Foundation is a non-profit organization dedicated to the decentralization, growth, and security of Media Network.
 - [Pocket Network](https://www.pokt.network/) - Decentralized RPC protocol for ANY blockchain.
